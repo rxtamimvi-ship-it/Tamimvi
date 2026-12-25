@@ -1,26 +1,28 @@
 // =======================================================
 // WEBSITE NAME (NICKNAME)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "TAMIM";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
 // =======================================================
-var telegram_channel_link = "telegram channel link";
+var telegram_channel_link = "t.me/tamimvi11";
 
 // =======================================================
 // TELEGRAM GROUP LINK
 // =======================================================
-var telegram_group_link = "telegram group link";
+var telegram_group_link = "https://t.me/tamimvi100";
 
 // =======================================================
 // YOUTUBE CHANNEL LINK
 // =======================================================
-var youtube_channel_link = "YouTube channel link";
+var youtube_channel_link = "https://www.youtube.com/@%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A7%AB%E0%A6%96";
 
 // =======================================================
 // NOTIFICATION TEXT
 // =======================================================
-var notification_text = `সবথেকে কম দামে টপ করার জন্য সেরা ওয়েবসাইট
-১০০% বিশ্বস্ত ও দ্রুত ডেলিভারিতে
-অর্ডার করুন নিশ্চিন্তে ♥️`;
+var notification_text = `আসসালামুয়ালাইকুম,, 🕋 
+আমাদের TOM-BD TOP UP SITE এ স্বাগত,,💝
+আমরা দিচ্ছি খুব কম দামে ডায়মন্ড এবং খুব তাড়াতাড়ি আপনি নিশ্চিত ভাবে আমাদের এখানে টপ আপ করতে পাড়েন কোনো ভয় নেই ,,
+তাই টপ আপ করুন নিশ্চিন্তে 
+`;
